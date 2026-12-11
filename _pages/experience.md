@@ -4,6 +4,14 @@ permalink: /experience/
 author_profile: true
 ---
 
+## Internship
+
+### Research Intern, [Aether AI](https://aetherlabs.ai/)
+
+October 2026 – Present
+
+I lead the development of models that infer bimanual robot actions from multi-view video, including designing the model architecture and data recipe.
+
 ## Education
 
 - **University of California, San Diego (UCSD)** ·  2023 – Present 
@@ -20,3 +28,8 @@ author_profile: true
 
 - **Shenzhen Middle School** · 2014 – 2017
   - Experimental Curriculum
+
+## Service and Recognition
+
+- **Gold Reviewer, ICML 2026** · 2026
+  - Recognized among the top reviewers based on area-chair ratings.
