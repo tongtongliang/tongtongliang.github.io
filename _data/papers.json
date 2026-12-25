@@ -2,8 +2,8 @@
   {
     "title": "Residual-Stream Burden Shapes Representation Learning in Diffusion Transformers",
     "authors": "**Tongtong Liang**, Siqi Kou, Ziqiao Xi, Esha Singh, Kun Zhou, Zhijie Deng, Alexander Cloninger, Yu-Xiang Wang, Rahul Parhi",
-    "venue": "Preprint · 2026",
-    "section": "preprints",
+    "venue": "ICLR 2027",
+    "section": "publications",
     "links": [
       {
         "label": "arXiv",
@@ -23,8 +23,8 @@
   {
     "title": "Mask Forcing: Improving Autoregressive Video Diffusion Distillation via Dual-Noise Masking Rollout",
     "authors": "Zhuoran Zhao, Shengju Qian, **Tongtong Liang**, Xianghao Kong, Songchun Zhang, Junchao Huang, Guian Fang, Xin Wang, Pan Hui, Anyi Rao",
-    "venue": "Preprint · 2026",
-    "section": "preprints",
+    "venue": "ICLR 2027",
+    "section": "publications",
     "links": [
       {
         "label": "arXiv",
